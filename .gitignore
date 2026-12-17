@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# Poids des modèles (voir models/README.md)
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.zip
+
+# Serveur : cache des audios et traductions Gemini
+server/cache_gemini/
+
+# Secrets
+.env
+*.key
+
+# Android
+android/.gradle/
+android/.idea/
+android/local.properties
+android/app/build/
+android/build/
+*.apk
+*.aab
+*.keystore
+*.jks
+*.idsig

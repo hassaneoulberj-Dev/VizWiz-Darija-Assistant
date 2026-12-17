@@ -1,0 +1,18 @@
+{
+  "BLEU-4": 0.12114086657974117,
+  "ROUGE-L": 0.36526219579307395,
+  "BLEU-1": 0.5326516336104025,
+  "BLEU-2": 0.32147526305393465,
+  "BLEU-3": 0.19412300073774516,
+  "images": 4573,
+  "phrases_distinctes": 2099,
+  "longueur_moyenne_mots": 10.628471462934616,
+  "repetitions_trigrammes_pct": 0.6997594576864203,
+  "phrases_vides_pct": 0.0,
+  "phrases_avec_unk_pct": 1.1152416356877324,
+  "modele": "distilled",
+  "split": "validation",
+  "best_epoch": 27,
+  "inference_pipeline_seconds": 108.39337836399864,
+  "parameters": 15410590
+}

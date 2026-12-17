@@ -1,0 +1,14 @@
+{
+  "modele": "atlasia/Terjman-Large-v2.0",
+  "beams": 1,
+  "jeu_test": "jeu_test_traduction_v1.csv",
+  "temps_total_s": 370.5,
+  "temps_moyen_par_phrase_s": 1.852,
+  "officiel_contre_references_validees": null,
+  "provisoire_contre_brouillons_IA": {
+    "n_phrases": 198,
+    "chrF++": 39.78,
+    "BLEU": 12.78
+  },
+  "note": "Le score provisoire compare a des brouillons non verifies : indicatif uniquement."
+}

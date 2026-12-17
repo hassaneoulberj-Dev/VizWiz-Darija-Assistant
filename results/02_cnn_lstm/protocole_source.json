@@ -1,0 +1,37 @@
+{
+  "identity": {
+    "annotations": "c463ec0ca88030a3d3613aba7dc26e9104c8a9764aa92a76666720d4d61dd323",
+    "split": "feb3a876eb0b208741e15a71b3d2a534921c973fff6fbf2236024be20f0340e9",
+    "student_vocab": "0e8a82bad703e5d97723d9cec0c80b2d99203c1850ddbad879381f4c9ca303a4",
+    "version": "BLIP_suite_1"
+  },
+  "model": {
+    "architecture": "cnn5_lstm_v1",
+    "hidden": 512,
+    "n_vocab": 10878,
+    "max_len": 40,
+    "image_size": 224,
+    "resize_short": 256,
+    "mean": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "std": [
+      0.229,
+      0.224,
+      0.225
+    ]
+  },
+  "seed": 42,
+  "batch": 32,
+  "lr": 0.0003,
+  "label_smoothing": 0.05,
+  "augment_train": true,
+  "validation_limit": 0,
+  "kind": "scratch",
+  "pretrained_weights": false,
+  "epochs": 50,
+  "early_stopping": false,
+  "patience": 7
+}

@@ -1,0 +1,36 @@
+SERVEUR V3 — DESCRIPTION LOCALE + TRADUCTION DARIJA LOCALE (TERJMAN) + VOIX GEMINI
+
+CE QUI CHANGE PAR RAPPORT A LA V2
+- La traduction anglais -> darija est faite sur le PC par votre Terjman fine-tune (aucun appel reseau).
+- Les deux audios (anglais et darija) restent produits par Gemini TTS, maintenant EN PARALLELE.
+- Sans cle Gemini, le serveur demarre quand meme : textes anglais + darija, sans audio.
+- Le protocole HTTP est identique a la V2 : l'APK actuel fonctionne sans modification.
+- Nouveaux champs dans la reponse : translation_model, translation_seconds, audio_seconds,
+  et translation_warning si un mot anglais courant n'a pas ete traduit (ex. "knob").
+- La V2 n'est pas modifiee. Pour revenir a la traduction Gemini : "translator": "gemini" dans configuration.json.
+
+AVANT LE PREMIER LANCEMENT (une seule fois)
+1. Le Python du serveur doit pouvoir lire Terjman :
+   C:\VizWiz\venv\Scripts\python.exe -m pip install sentencepiece sacremoses
+2. Verifier le chemin du modele dans configuration.json :
+   "terjman": "C:/VizWiz/resultats_entrainement/Terjman/terjman_vizwiz"
+3. Tester le traducteur seul (2 minutes) :
+   cd "C:\VizWiz\resultats_entrainement\VizWiz_Gemini_20261127\SERVEUR_V3_TERJMAN"
+   C:\VizWiz\venv\Scripts\python.exe test_terjman_reel.py
+   Ouvrir test_terjman_reel_resultat.txt dans le Bloc-notes pour lire la darija.
+4. Optionnel : tests du serveur sans modele ni cle :
+   C:\VizWiz\venv\Scripts\python.exe test_v3.py
+
+LANCEMENT
+- Arreter l'ancien serveur (Ctrl+C) : un seul serveur sur le port 8000.
+- Double-cliquer LANCER_BLIP.cmd (ou DEMARRER_SERVEUR.cmd).
+- Copier la cle Gemini quand c'est demande (pour les audios). Entree sans cle = serveur sans audio.
+- La console affiche : "Traducteur pret en ... s | essai : ...", puis le CODE DE CONNEXION.
+- Sur le telephone : meme adresse qu'avant, nouveau code de connexion.
+
+CE QU'IL FAUT SAVOIR
+- Terjman est charge sur le CPU (environ 1 Go de memoire en float32). BLIP garde le GPU s'il y en a un.
+- Temps attendu : description + environ 1 s de traduction + le temps de Gemini TTS (le plus long).
+- Si Gemini TTS est surcharge (503), le texte darija s'affiche quand meme ; l'erreur audio est indiquee.
+- Les audios deja generes sont en cache (dossier cache_gemini) : une meme phrase ne coute plus d'appel.
+- Terjman est sous licence CC BY-NC 4.0 : usage academique uniquement.

@@ -1,0 +1,21 @@
+{
+  "visual_model": "blip",
+  "translator": "terjman",
+  "python": "../.venv/Scripts/python.exe",
+  "port": 8000,
+  "translation_models": [
+    "gemini-4-hydrogen",
+    "gemini-3.1-flash-lite",
+    "gemini-3.5-flash-lite"
+  ],
+  "tts_models": [
+    "gemini-3.8-flash-tts",
+    "gemini-3.8-flash-lite-tts"
+  ],
+  "paths": {
+    "blip": "../models/blip/best_blip",
+    "cnn_lstm": "../models/cnn_lstm",
+    "distillation": "../models/distillation",
+    "terjman": "../models/terjman_vizwiz"
+  }
+}

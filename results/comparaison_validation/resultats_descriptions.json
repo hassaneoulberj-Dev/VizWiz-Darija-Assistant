@@ -1,0 +1,179 @@
+{
+  "metriques": {
+    "BLIP initial": {
+      "BLEU-1": 0.6748,
+      "BLEU-2": 0.48461,
+      "BLEU-3": 0.33842,
+      "BLEU-4": 0.23147,
+      "METEOR": 0.21192,
+      "ROUGE-L": 0.47489,
+      "CIDEr": 0.71174,
+      "ROUGE-L IC bas": 0.47028,
+      "ROUGE-L IC haut": 0.47957,
+      "CIDEr IC bas": 0.69213,
+      "CIDEr IC haut": 0.73165
+    },
+    "BLIP continuation": {
+      "BLEU-1": 0.66884,
+      "BLEU-2": 0.48199,
+      "BLEU-3": 0.33869,
+      "BLEU-4": 0.2348,
+      "METEOR": 0.21059,
+      "ROUGE-L": 0.46969,
+      "CIDEr": 0.70924,
+      "ROUGE-L IC bas": 0.46493,
+      "ROUGE-L IC haut": 0.47426,
+      "CIDEr IC bas": 0.688,
+      "CIDEr IC haut": 0.72984
+    },
+    "CNN-LSTM (scratch)": {
+      "BLEU-1": 0.5013,
+      "BLEU-2": 0.29126,
+      "BLEU-3": 0.16677,
+      "BLEU-4": 0.09896,
+      "METEOR": 0.12958,
+      "ROUGE-L": 0.34657,
+      "CIDEr": 0.17423,
+      "ROUGE-L IC bas": 0.34289,
+      "ROUGE-L IC haut": 0.3501,
+      "CIDEr IC bas": 0.16491,
+      "CIDEr IC haut": 0.1845
+    },
+    "CNN-LSTM distille": {
+      "BLEU-1": 0.53344,
+      "BLEU-2": 0.32259,
+      "BLEU-3": 0.19442,
+      "BLEU-4": 0.12112,
+      "METEOR": 0.14256,
+      "ROUGE-L": 0.36981,
+      "CIDEr": 0.22016,
+      "ROUGE-L IC bas": 0.36614,
+      "ROUGE-L IC haut": 0.37387,
+      "CIDEr IC bas": 0.20879,
+      "CIDEr IC haut": 0.23198
+    }
+  },
+  "comportement": {
+    "BLIP initial": {
+      "longueur moyenne (mots)": 10.7079,
+      "descriptions distinctes": 4094.0,
+      "descriptions distinctes (%)": 89.5255,
+      "distinct-1": 0.0446,
+      "distinct-2": 0.1708,
+      "vocabulaire utilise (mots)": 2185.0,
+      "phrases avec trigramme repete (%)": 2.0555,
+      "phrases tronquees >= 30 mots (%)": 0.1531,
+      "photos signalees par >=1 reference (n)": 235.0,
+      "qualite signalee : precision (%)": 36.9863,
+      "qualite signalee : rappel (%)": 11.4894,
+      "qualite signalee : F1 (%)": 17.5325
+    },
+    "BLIP continuation": {
+      "longueur moyenne (mots)": 10.7925,
+      "descriptions distinctes": 4199.0,
+      "descriptions distinctes (%)": 91.8216,
+      "distinct-1": 0.0496,
+      "distinct-2": 0.1916,
+      "vocabulaire utilise (mots)": 2447.0,
+      "phrases avec trigramme repete (%)": 2.3398,
+      "phrases tronquees >= 30 mots (%)": 0.0437,
+      "photos signalees par >=1 reference (n)": 235.0,
+      "qualite signalee : precision (%)": 36.6197,
+      "qualite signalee : rappel (%)": 11.0638,
+      "qualite signalee : F1 (%)": 16.9935
+    },
+    "CNN-LSTM (scratch)": {
+      "longueur moyenne (mots)": 10.6766,
+      "descriptions distinctes": 2121.0,
+      "descriptions distinctes (%)": 46.3809,
+      "distinct-1": 0.0148,
+      "distinct-2": 0.0483,
+      "vocabulaire utilise (mots)": 722.0,
+      "phrases avec trigramme repete (%)": 3.2583,
+      "phrases tronquees >= 30 mots (%)": 0.0,
+      "photos signalees par >=1 reference (n)": 235.0,
+      "qualite signalee : precision (%)": 41.3793,
+      "qualite signalee : rappel (%)": 10.2128,
+      "qualite signalee : F1 (%)": 16.3823
+    },
+    "CNN-LSTM distille": {
+      "longueur moyenne (mots)": 10.6285,
+      "descriptions distinctes": 2099.0,
+      "descriptions distinctes (%)": 45.8998,
+      "distinct-1": 0.021,
+      "distinct-2": 0.0611,
+      "vocabulaire utilise (mots)": 1019.0,
+      "phrases avec trigramme repete (%)": 0.6998,
+      "phrases tronquees >= 30 mots (%)": 0.0,
+      "photos signalees par >=1 reference (n)": 235.0,
+      "qualite signalee : precision (%)": 39.6226,
+      "qualite signalee : rappel (%)": 8.9362,
+      "qualite signalee : F1 (%)": 14.5833
+    }
+  },
+  "comparaisons": [
+    {
+      "modele A": "BLIP initial",
+      "modele B": "BLIP continuation",
+      "CIDEr A - B": 0.0025,
+      "IC 95 % bas": -0.00917,
+      "IC 95 % haut": 0.01312,
+      "p (bootstrap)": 0.732,
+      "difference significative (5 %)": false
+    },
+    {
+      "modele A": "BLIP initial",
+      "modele B": "CNN-LSTM (scratch)",
+      "CIDEr A - B": 0.53751,
+      "IC 95 % bas": 0.51529,
+      "IC 95 % haut": 0.55749,
+      "p (bootstrap)": 0.001,
+      "difference significative (5 %)": true
+    },
+    {
+      "modele A": "BLIP initial",
+      "modele B": "CNN-LSTM distille",
+      "CIDEr A - B": 0.49158,
+      "IC 95 % bas": 0.47052,
+      "IC 95 % haut": 0.51112,
+      "p (bootstrap)": 0.001,
+      "difference significative (5 %)": true
+    },
+    {
+      "modele A": "BLIP continuation",
+      "modele B": "CNN-LSTM (scratch)",
+      "CIDEr A - B": 0.53501,
+      "IC 95 % bas": 0.51375,
+      "IC 95 % haut": 0.55598,
+      "p (bootstrap)": 0.001,
+      "difference significative (5 %)": true
+    },
+    {
+      "modele A": "BLIP continuation",
+      "modele B": "CNN-LSTM distille",
+      "CIDEr A - B": 0.48908,
+      "IC 95 % bas": 0.46767,
+      "IC 95 % haut": 0.51114,
+      "p (bootstrap)": 0.001,
+      "difference significative (5 %)": true
+    },
+    {
+      "modele A": "CNN-LSTM (scratch)",
+      "modele B": "CNN-LSTM distille",
+      "CIDEr A - B": -0.04593,
+      "IC 95 % bas": -0.05647,
+      "IC 95 % haut": -0.03535,
+      "p (bootstrap)": 0.001,
+      "difference significative (5 %)": true
+    }
+  ],
+  "notes": [
+    "Images : 4573 (validation interne VizWiz, meme decoupage et memes 5 references pour tous les modeles)",
+    "Tokenisation : PTBTokenizer (officiel COCO)",
+    "Outil : pycocoevalcap (implementation officielle COCO) ; CIDEr = CIDEr-D",
+    "IC 95 % : bootstrap sur les images, 1000 tirages, graine 2026",
+    "Les meilleurs checkpoints ont ete choisis sur cette meme validation : scores legerement optimistes.",
+    "Signalement qualite : photo comptee 'mauvaise qualite' si au moins 1 reference sur 5 le dit (mots-cles flou/sombre/illisible...). Signal faible : les references filtrees du projet en contiennent peu.",
+    "Les valeurs BLEU peuvent differer de celles des notebooks d'entrainement (tokenisation differente)."
+  ]
+}

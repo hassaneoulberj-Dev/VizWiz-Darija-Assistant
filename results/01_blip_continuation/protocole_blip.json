@@ -1,0 +1,24 @@
+{
+  "kind": "blip",
+  "identity": {
+    "annotations": "c463ec0ca88030a3d3613aba7dc26e9104c8a9764aa92a76666720d4d61dd323",
+    "split": "feb3a876eb0b208741e15a71b3d2a534921c973fff6fbf2236024be20f0340e9",
+    "student_vocab": "0e8a82bad703e5d97723d9cec0c80b2d99203c1850ddbad879381f4c9ca303a4",
+    "version": "BLIP_suite_1"
+  },
+  "seed": 42,
+  "vision_frozen": true,
+  "lr": 3e-06,
+  "batch": 2,
+  "accumulation": 8,
+  "epochs": 5,
+  "patience": 2,
+  "max_tokens": 40,
+  "generation": {
+    "num_beams": 1,
+    "max_new_tokens": 39
+  },
+  "grouped": false,
+  "source": "/kaggle/input/datasets/hassaneoulberj/blip-source/best_blip",
+  "version": "sans_backup_1"
+}

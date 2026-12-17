@@ -1,0 +1,148 @@
+id,english,darija,review_status
+ex001,A glass is on the table.,كاين كاس فوق الطابلة.,draft
+ex002,A phone is on the table.,كاين تليفون فوق الطابلة.,draft
+ex003,A person is holding a bottle.,شي واحد شاد قرعة.,draft
+ex004,The image is blurry.,التصويرة مغبشة.,draft
+ex005,A white bottle is on a table.,كاينة قرعة بيضا فوق طابلة.,draft
+ex006,A black phone is next to a glass.,كاين تليفون كحل حدا كاس.,draft
+ex007,A red cup is on a desk.,كاين كاس حمر فوق مكتب.,draft
+ex008,A computer screen is showing a window with a message.,شاشة ديال الكمبيوتر كاتبيّن نافذة فيها رسالة.,draft
+ex009,A hand is holding a box.,كاينة يد شادة علبة.,draft
+ex010,A closed door is visible.,كاين باب مسدود باين.,draft
+ex011,A chair is next to a table.,كاين كرسي حدا طابلة.,draft
+ex012,A cable is lying on the desk.,كاين كابل فوق المكتب.,draft
+ex013,A book is on the floor.,كاين كتاب فوق الأرض.,draft
+ex014,A pair of shoes is on the floor.,كاين زوج ديال الصباط فوق الأرض.,draft
+ex015,A small dog is sitting on a sofa.,كاين كلب صغير جالس فوق كنبة.,draft
+ex016,A cat is under a chair.,كاينة قطة تحت كرسي.,draft
+ex017,A blue bag is on a bed.,كاينة صاك زرقا فوق سرير.,draft
+ex018,A white plate is on the table.,كاين طبسيل بيض فوق الطابلة.,draft
+ex019,A spoon is next to a plate.,كاينة معلقة حدا طبسيل.,draft
+ex020,A fork is inside a glass.,كاينة فرشيطة داخل كاس.,draft
+ex021,A bottle of water is on a counter.,كاينة قرعة ديال الما فوق الكونطوار.,draft
+ex022,A can of food is on a table.,كاينة علبة ديال الماكلة فوق طابلة.,draft
+ex023,A box of frozen food is on the table.,كاينة علبة ديال الماكلة مجمدة فوق الطابلة.,draft
+ex024,A white piece of paper has text on it.,كاينة ورقة بيضا فيها كتابة.,draft
+ex025,A barcode is printed on a box.,كاين باركود مطبوع فوق علبة.,draft
+ex026,A pen is on a sofa.,كاين ستيلو فوق كنبة.,draft
+ex027,A black keyboard is in front of a screen.,كاين كلافيي كحل قدام شاشة.,draft
+ex028,A remote control is on the bed.,كاينة تيليكوموند فوق السرير.,draft
+ex029,A green bottle is behind a cup.,كاينة قرعة خضرا مور كاس.,draft
+ex030,A person is standing near a door.,شي واحد واقف حدا باب.,draft
+ex031,A car is parked on the street.,كاينة طوموبيل واقفة فالزنقة.,draft
+ex032,Two cups are on a table.,كاينين جوج كيسان فوق طابلة.,draft
+ex033,Three bottles are on a shelf.,كاينين ثلاثة ديال القراعي فوق رف.,draft
+ex034,A box is open.,كاينة علبة محلولة.,draft
+ex035,A box is closed.,كاينة علبة مسدودة.,draft
+ex036,A dark image with an unclear object.,تصويرة مظلمة فيها شي حاجة ما بايناش مزيان.,draft
+ex037,A plastic container is on a table.,كاينة علبة ديال البلاستيك فوق طابلة.,draft
+ex038,A yellow fruit is in a bowl.,كاينة فاكهة صفرا داخل زلافة.,draft
+ex039,A white towel is on a chair.,كاينة فوطة بيضا فوق كرسي.,draft
+ex040,A person is holding a phone.,شي واحد شاد تليفون.,draft
+ex041,There is no person in the image.,ما كاين حتى شي واحد فالتصويرة.,draft
+ex042,A bottle appears to be empty.,كاينة قرعة كاتبان خاوية.,draft
+ex043,A cup is to the left of a plate.,كاين كاس على اليسر ديال طبسيل.,draft
+ex044,A cup is to the right of a plate.,كاين كاس على اليمين ديال طبسيل.,draft
+ex045,A red and black pen is lying on a sofa.,كاين ستيلو حمر وكحل فوق كنبة.,draft
+ex046,A brown cardboard box is on the floor.,كاينة كارتونة بنية فوق الأرض.,draft
+ex047,A white wall is behind the table.,كاين حيط بيض مور الطابلة.,draft
+ex048,A phone charger is connected to a cable.,كاين شارجور ديال التليفون مربوط بكابل.,draft
+ex049,A window is open.,كاينة شرجم محلولة.,draft
+ex050,A window is closed.,كاينة شرجم مسدودة.,draft
+ex051,There is a bottle on the table.,كاينة قرعة فوق الطابلة.,draft
+ex052,There is a bottle under the chair.,كاينة قرعة تحت الكرسي.,draft
+ex053,There is a bottle beside the laptop.,كاينة قرعة حدا البيسي المحمول.,draft
+ex054,There is a bottle inside the bag.,كاينة قرعة داخل الساك.,draft
+ex055,There is a phone on the table.,كاين تليفون فوق الطابلة.,draft
+ex056,There is a phone under the chair.,كاين تليفون تحت الكرسي.,draft
+ex057,There is a phone beside the laptop.,كاين تليفون حدا البيسي المحمول.,draft
+ex058,There is a phone inside the bag.,كاين تليفون داخل الساك.,draft
+ex059,There is a glass on the table.,كاين كاس فوق الطابلة.,draft
+ex060,There is a glass under the chair.,كاين كاس تحت الكرسي.,draft
+ex061,There is a glass beside the laptop.,كاين كاس حدا البيسي المحمول.,draft
+ex062,There is a glass inside the bag.,كاين كاس داخل الساك.,draft
+ex063,There is a book on the table.,كاين كتاب فوق الطابلة.,draft
+ex064,There is a book under the chair.,كاين كتاب تحت الكرسي.,draft
+ex065,There is a book beside the laptop.,كاين كتاب حدا البيسي المحمول.,draft
+ex066,There is a book inside the bag.,كاين كتاب داخل الساك.,draft
+ex067,There is a plate on the table.,كاين طبسيل فوق الطابلة.,draft
+ex068,There is a plate under the chair.,كاين طبسيل تحت الكرسي.,draft
+ex069,There is a plate beside the laptop.,كاين طبسيل حدا البيسي المحمول.,draft
+ex070,There is a plate inside the bag.,كاين طبسيل داخل الساك.,draft
+ex071,There is a spoon on the table.,كاينة معلقة فوق الطابلة.,draft
+ex072,There is a spoon under the chair.,كاينة معلقة تحت الكرسي.,draft
+ex073,There is a spoon beside the laptop.,كاينة معلقة حدا البيسي المحمول.,draft
+ex074,There is a spoon inside the bag.,كاينة معلقة داخل الساك.,draft
+ex075,There is a bag on the table.,كاين ساك فوق الطابلة.,draft
+ex076,There is a bag under the chair.,كاين ساك تحت الكرسي.,draft
+ex077,There is a bag beside the laptop.,كاين ساك حدا البيسي المحمول.,draft
+ex078,There is a box on the table.,كاينة علبة فوق الطابلة.,draft
+ex079,There is a box under the chair.,كاينة علبة تحت الكرسي.,draft
+ex080,There is a box beside the laptop.,كاينة علبة حدا البيسي المحمول.,draft
+ex081,There is a box inside the bag.,كاينة علبة داخل الساك.,draft
+ex082,There is a remote control on the table.,كاينة تيليكوموند فوق الطابلة.,draft
+ex083,There is a remote control under the chair.,كاينة تيليكوموند تحت الكرسي.,draft
+ex084,There is a remote control beside the laptop.,كاينة تيليكوموند حدا البيسي المحمول.,draft
+ex085,There is a remote control inside the bag.,كاينة تيليكوموند داخل الساك.,draft
+ex086,There is a keyboard on the table.,كاين كلافيي فوق الطابلة.,draft
+ex087,There is a keyboard under the chair.,كاين كلافيي تحت الكرسي.,draft
+ex088,There is a keyboard beside the laptop.,كاين كلافيي حدا البيسي المحمول.,draft
+ex089,There is a keyboard inside the bag.,كاين كلافيي داخل الساك.,draft
+ex090,There is a towel on the table.,كاينة فوطة فوق الطابلة.,draft
+ex091,There is a towel under the chair.,كاينة فوطة تحت الكرسي.,draft
+ex092,There is a towel beside the laptop.,كاينة فوطة حدا البيسي المحمول.,draft
+ex093,There is a towel inside the bag.,كاينة فوطة داخل الساك.,draft
+ex094,There is a shoe on the table.,كاينة صباطة فوق الطابلة.,draft
+ex095,There is a shoe under the chair.,كاينة صباطة تحت الكرسي.,draft
+ex096,There is a shoe beside the laptop.,كاينة صباطة حدا البيسي المحمول.,draft
+ex097,There is a shoe inside the bag.,كاينة صباطة داخل الساك.,draft
+ex098,The text is too small to read.,الكتابة صغيرة بزاف وما بايناش باش تتقرا.,draft
+ex099,The label is partly covered by a hand.,اليد مغطية شي جزء من الليتيكيت.,draft
+ex100,The photo is too dark to identify the object.,التصويرة مظلمة بزاف وما باينش شنو هو هاد الشي.,draft
+ex101,The image shows only part of a bottle.,التصويرة كاتبيّن غير شي جزء من قرعة.,draft
+ex102,The object may be a remote control.,هاد الشي يقدر يكون تيليكوموند.,draft
+ex103,I cannot tell what is inside the box.,ما نقدرش نعرف شنو كاين داخل العلبة.,draft
+ex104,There are two cups on the table.,كاينين جوج كيسان فوق الطابلة.,draft
+ex105,Three bottles are standing on a shelf.,كاينين تلاتة ديال القراعي واقفين فوق رف.,draft
+ex106,One shoe is visible beside the door.,باينة صباطة وحدة حدا الباب.,draft
+ex107,The bottle is empty.,القرعة خاوية.,draft
+ex108,The glass contains water.,فالكاس كاين الما.,draft
+ex109,The box is closed.,العلبة مسدودة.,draft
+ex110,The door is open.,الباب محلول.,draft
+ex111,A hand is holding a small white box.,يد شادة علبة صغيرة بيضا.,draft
+ex112,A finger covers the camera lens.,صبع مغطي عدسة الكاميرا.,draft
+ex113,The picture is out of focus.,التصويرة ما واضحةش حيث الفوكس ما مضبوطش.,draft
+ex114,The reflection makes the label hard to read.,الانعكاس مصعّب قراية الليتيكيت.,draft
+ex115,A computer screen displays an error message.,شاشة ديال الكمبيوتر كاتبيّن رسالة ديال خطأ.,draft
+ex116,The phone screen is black.,شاشة التليفون كحلة.,draft
+ex117,A cable is connected to the laptop.,كاين كابل موصول بالبيسي المحمول.,draft
+ex118,A cable is lying next to the charger.,كاين كابل حدا الشارجور.,draft
+ex119,A person is sitting on a chair.,شي واحد جالس فوق كرسي.,draft
+ex120,A person is standing near the door.,شي واحد واقف حدا الباب.,draft
+ex121,A cat is sleeping on a sofa.,قط ناعس فوق الكنبة.,draft
+ex122,A dog is standing on the floor.,كلب واقف فوق الأرض.,draft
+ex123,A plate contains bread.,فطبسيل كاين الخبز.,draft
+ex124,A bowl contains soup.,فزلافة كاينة الشوربة.,draft
+ex125,An apple is next to a banana.,كاينة تفاحة حدا بانانة.,draft
+ex126,A packet of food is on the counter.,كاين باكي ديال الماكلة فوق الكونطوار.,draft
+ex127,The brand name is not readable.,سمية الماركة ما بايناش باش تتقرا.,draft
+ex128,The expiration date is not visible.,تاريخ نهاية الصلاحية ما باينش.,draft
+ex129,"A medicine box is visible, but its name cannot be read.",باينة علبة ديال الدوا ولكن سميتو ما كاتقراش.,draft
+ex130,A bottle has a blue cap.,قرعة عندها غطا زرق.,draft
+ex131,A white mug has a black handle.,كاس بيض عندو يد كحلة.,draft
+ex132,The red box is to the left of the blue box.,العلبة الحمرا كاينة على ليسر ديال العلبة الزرقا.,draft
+ex133,The spoon is to the right of the plate.,المعلقة كاينة على ليمن ديال الطبسيل.,draft
+ex134,A chair is behind the table.,كاين كرسي مورا الطابلة.,draft
+ex135,A bag is in front of the door.,كاين ساك قدام الباب.,draft
+ex136,No person is visible in the photo.,ما باين حتى شي واحد فالتصويرة.,draft
+ex137,The object is partly outside the frame.,شي جزء من هاد الشي خارج التصويرة.,draft
+ex138,The room appears to be a kitchen.,هاد البيت كايبان بحال كوزينة.,draft
+ex139,The photo shows a close-up of fabric.,التصويرة كاتبيّن الثوب من قريب.,draft
+ex140,A folded shirt is on a bed.,كاينة قميجة مطوية فوق الناموسية.,draft
+ex141,A pair of glasses is on a book.,كاينة نضاضر فوق كتاب.,draft
+ex142,A watch is on a person's wrist.,كاينة ساعة فمعصم شي واحد.,draft
+ex143,The image is clear but the text is not readable.,التصويرة واضحة ولكن الكتابة ما كاتقراش.,draft
+ex144,"A small object is visible, but I cannot identify it.",باين شي حاجة صغيرة ولكن ما نقدرش نعرف شنو هي.,draft
+ex145,The container appears to be made of plastic.,العلبة كاتبان مصنوعة من البلاستيك.,draft
+ex146,The glass is not full.,الكاس ما عامرش.,draft
+ex147,There is no lid on the container.,العلبة ما عليهاش الغطا.,draft

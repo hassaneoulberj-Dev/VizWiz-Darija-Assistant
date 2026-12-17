@@ -1,0 +1,15 @@
+# Notebooks d'entraînement (Kaggle / Colab GPU) et scripts d'évaluation
+torch
+torchvision
+transformers>=5.0
+safetensors
+sentencepiece
+sacremoses
+Pillow
+numpy
+pandas
+matplotlib
+openpyxl
+sacrebleu
+pycocoevalcap
+google-genai   # uniquement pour la préparation du corpus de traduction

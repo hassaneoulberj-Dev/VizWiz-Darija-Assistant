@@ -1,0 +1,18 @@
+plugins { id 'com.android.application' }
+
+android {
+    namespace 'ma.vizwiz.assistant'
+    compileSdk 34
+    defaultConfig {
+        applicationId 'ma.vizwiz.assistant'
+        minSdk 26
+        targetSdk 34
+        versionCode 3
+        versionName '1.1'
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+// Application Java native, sans dépendance Android externe.

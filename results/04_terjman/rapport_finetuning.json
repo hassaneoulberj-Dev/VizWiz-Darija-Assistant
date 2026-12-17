@@ -1,0 +1,113 @@
+{
+  "modele_depart": "/kaggle/input/datasets/hassaneoulberj/terjman-large-v2",
+  "corpus": "/kaggle/input/datasets/hassaneoulberj/corpus-traduction-vizwiz/corpus_relecture.xlsx",
+  "paires": {
+    "total": 1486,
+    "train": 1338,
+    "validation": 148,
+    "corrigees_a_la_main": 148
+  },
+  "reglages": {
+    "graine": 2026,
+    "epoques": 3,
+    "lr": 3e-05,
+    "batch": 16,
+    "max_src": 64,
+    "max_tgt": 96,
+    "generation": "num_beams=1, no_repeat_ngram_size=3"
+  },
+  "avant": {
+    "validation": {
+      "chrF++": 42.14,
+      "BLEU": 15.21,
+      "n": 148
+    }
+  },
+  "apres": {
+    "validation": {
+      "chrF++": 77.56,
+      "BLEU": 64.77,
+      "n": 148
+    }
+  },
+  "meilleure_epoque": {
+    "epoque": 3,
+    "chrF++": 77.56
+  },
+  "historique": [
+    {
+      "epoque": 1,
+      "perte_train": 1.1214,
+      "chrF++": 71.34,
+      "BLEU": 55.1,
+      "n": 148
+    },
+    {
+      "epoque": 2,
+      "perte_train": 0.5764,
+      "chrF++": 76.93,
+      "BLEU": 64.12,
+      "n": 148
+    },
+    {
+      "epoque": 3,
+      "perte_train": 0.4224,
+      "chrF++": 77.56,
+      "BLEU": 64.77,
+      "n": 148
+    }
+  ],
+  "pieges": [
+    {
+      "anglais": "A bottle of wine is on top of a table.",
+      "avant": "قرعة ديال الان فوق الطبلة.",
+      "apres": "قرعة ديال الشراب كاينة فوق طبلة."
+    },
+    {
+      "anglais": "A pair of scissors on a desk.",
+      "avant": "زوج ديال المقص فوق البيرو.",
+      "apres": "جوج مقص فوق بيرو."
+    },
+    {
+      "anglais": "A black remote control is on a white blanket.",
+      "avant": "الكونترول ديال الدار الكحلة كاين فوق كوفيرطة بيضا.",
+      "apres": "تيليكوموند كحلة كاينة فوق مانطة بيضا."
+    },
+    {
+      "anglais": "A wallet is on a wooden table.",
+      "avant": "البورطابل فوق طابلة خشبية.",
+      "apres": "بورطابل كاين فوق طبلة ديال الخشب."
+    },
+    {
+      "anglais": "A white microwave with a red knob.",
+      "avant": "الميكروويف الأبيض مع نونة حمرا.",
+      "apres": "ميكروويف بيض فيه knob حمر."
+    },
+    {
+      "anglais": "A can of chicken soup is on a table.",
+      "avant": "علبة ديال حريرة الدجاج فوق الطبلة.",
+      "apres": "حكة ديال شوربة دجاج كاينة فوق طبلة."
+    },
+    {
+      "anglais": "A glass of beer with a plate and napkins.",
+      "avant": "كاس ديال البيرة مع طبسيل وسروال.",
+      "apres": "كاس ديال بيرة مع طبسيل وسروال."
+    },
+    {
+      "anglais": "A blurry image of a white object.",
+      "avant": "صورة مشوشة ديال شي حاجة بيضا.",
+      "apres": "تصويرة مغبشة ديال حاجة بيضا."
+    },
+    {
+      "anglais": "A black screen with nothing else in the image.",
+      "avant": "شاشة كحلة بلا ما تكون فيها والو آخر فالصورة.",
+      "apres": "شاشة كحلة وما كاين حتى حاجة أخرى فالصورة."
+    },
+    {
+      "anglais": "A package of coffee beans is on a dark surface.",
+      "avant": "باكيت ديال حبوب القهوة كاين على سطح غامق.",
+      "apres": "باكية ديال لوبيا ديال قهوة كاينة فوق سطح غامق."
+    }
+  ],
+  "note": "Validation = brouillons Gemini en majorite : score indicatif. Evaluation officielle sur le jeu de test valide."
+}

@@ -1,0 +1,2 @@
+BLEU-4,ROUGE-L,BLEU-1,BLEU-2,BLEU-3,images,phrases_distinctes,longueur_moyenne_mots,repetitions_trigrammes_pct,phrases_vides_pct,phrases_avec_unk_pct,modele,split,inference_pipeline_seconds,parameters
+0.23088764256800354,0.47101719440638984,0.6730935251798561,0.4829565781407991,0.3374658184480064,4573,4094,10.638530505138858,2.0336759239011593,0.0,0.0,blip,validation,735.5185126730012,223971644
